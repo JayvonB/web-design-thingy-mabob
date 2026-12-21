@@ -16,5 +16,20 @@ body{
     cursor: pointer;
     width: 200px;
     height: 200px;
-    
 }
+
+#jingle {
+    display: inline-block;
+    animation: wave 3s ease-in-out infinite;
+    animation-delay: calc(0.1s * var(--i));
+  }
+  
+  @keyframes wave {
+    0%, 100% {
+      transform: translateY(-10px) translateX(-50%);
+    }
+    50% {
+      transform: translateY(0px) translateX(-50%);
+    }
+  }
+  
